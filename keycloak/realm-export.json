@@ -1,0 +1,20 @@
+{
+  "id": "portal",
+  "realm": "portal",
+  "enabled": true,
+  "clients": [
+    {
+      "clientId": "portal-client",
+      "enabled": true,
+      "publicClient": true,
+      "redirectUris": [
+        "http://localhost:3000/*"
+      ],
+      "webOrigins": [
+        "+"
+      ],
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": true
+    }
+  ]
+}
